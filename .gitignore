@@ -1,0 +1,13 @@
+sim.out
+simv
+simv.daidir/
+csrc/
+ucli.key
+*.vcd
+*.vpd
+*.fsdb
+xcelium.d/
+xrun.*
+waves.shm/
+INCA_libs/
+*.log
